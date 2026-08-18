@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mahadev | Shravana Somavara</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+    <!-- =================================
+         TOP MAHADEV CHANT
+    ================================== -->
+
+    <div class="top-chant">
+
+        🔱 ॐ नमः पार्वती पतये हर हर महादेव 🔱
+
+    </div>
+
+
+
+    <!-- =================================
+         BACKGROUND
+    ================================== -->
+
+    <div class="stars"></div>
+
+    <div id="petals"></div>
+
+
+    <!-- Floating Om -->
+
+    <div class="floating-om om1">ॐ</div>
+
+    <div class="floating-om om2">ॐ</div>
+
+    <div class="floating-om om3">ॐ</div>
+
+
+    <!-- Moon -->
+
+    <div class="moon">
+        ☾
+    </div>
+
+
+
+    <!-- =================================
+         HEADER
+    ================================== -->
+
+    <header>
+
+        <div class="logo">
+
+            ॐ
+
+            <span>
+                हर हर महादेव
+            </span>
+
+        </div>
+
+
+        <nav>
+
+            <a href="#home">
+                Home
+            </a>
+
+            <a href="#mantra">
+                Mantra
+            </a>
+
+            <a href="#aaradhana">
+                Aaradhana
+            </a>
+
+            <a href="#blessing">
+                Blessing
+            </a>
+
+        </nav>
+
+
+        <button
+            id="musicBtn"
+            class="music-btn">
+
+            🎵
+
+        </button>
+
+    </header>
+
+
+
+    <!-- =================================
+         HERO SECTION
+    ================================== -->
+
+    <section
+        id="home"
+        class="hero">
+
+
+        <!-- LEFT SIDE -->
+
+        <div class="hero-text">
+
+
+            <p class="small-title">
+
+                🔱 SHRAVANA SOMAVARA 🔱
+
+            </p>
+
+
+            <h1>
+
+                ॐ नमः शिवाय
+
+            </h1>
+
+
+            <p class="subtitle">
+
+                OM NAMAH SHIVAYA
+
+            </p>
+
+
+            <div class="gold-line"></div>
+
+
+            <p class="description">
+
+                May Lord Shiva bless you and your family
+                with peace, strength, happiness and success.
+
+            </p>
+
+
+            <p class="har">
+
+                हर हर महादेव 🙏
+
+            </p>
+
+
+        </div>
+
+
+
+        <!-- SHIVA IMAGE -->
+
+        <div class="shiva-wrapper">
+
+
+            <div class="glow-ring"></div>
+
+
+            <img
+                src="images/shiva.jpg"
+                alt="Lord Shiva"
+                class="shiva-image">
+
+
+            <div class="trishul">
+
+                🔱
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =================================
+         MANTRA SECTION
+    ================================== -->
+
+    <section
+        id="mantra"
+        class="section">
+
+
+        <div class="section-title">
+
+            <span>
+                📿
+            </span>
+
+            <h2>
+                Chant the Mantra
+            </h2>
+
+            <p>
+                ॐ नमः शिवाय
+            </p>
+
+        </div>
+
+
+
+        <div class="mantra-card">
+
+
+            <div class="mantra-symbol">
+
+                ॐ
+
+            </div>
+
+
+            <h3>
+
+                Om Namah Shivaya
+
+            </h3>
+
+
+            <div class="counter">
+
+                <span id="count">
+                    0
+                </span>
+
+                <small>
+                    / 108
+                </small>
+
+            </div>
+
+
+            <button
+                class="gold-btn"
+                onclick="chantMantra()">
+
+                🔱 Chant Now
+
+            </button>
+
+
+            <button
+                class="reset-btn"
+                onclick="resetMantra()">
+
+                Reset
+
+            </button>
+
+
+            <p class="counter-note">
+
+                Chant 108 times and feel the divine energy.
+
+            </p>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =================================
+         SHIVA AARADHANA
+    ================================== -->
+
+    <section
+        id="aaradhana"
+        class="section">
+
+
+        <div class="section-title">
+
+            <span>
+                🪔
+            </span>
+
+            <h2>
+                Shiva Aaradhana
+            </h2>
+
+            <p>
+                Offer your prayers with devotion
+            </p>
+
+        </div>
+
+
+
+        <div class="aaradhana-grid">
+
+
+            <!-- Abhishekam -->
+
+            <div class="puja-card">
+
+                <div class="puja-icon">
+                    💧
+                </div>
+
+                <h3>
+                    Abhishekam
+                </h3>
+
+                <p>
+                    Offer pure water to Shiva.
+                </p>
+
+            </div>
+
+
+
+            <!-- Bilva -->
+
+            <div class="puja-card">
+
+                <div class="puja-icon">
+                    🌿
+                </div>
+
+                <h3>
+                    Bilva Patra
+                </h3>
+
+                <p>
+                    Offer Bilva leaves with devotion.
+                </p>
+
+            </div>
+
+
+
+            <!-- Flowers -->
+
+            <div class="puja-card">
+
+                <div class="puja-icon">
+                    🌸
+                </div>
+
+                <h3>
+                    Pushpa
+                </h3>
+
+                <p>
+                    Offer flowers to Mahadev.
+                </p>
+
+            </div>
+
+
+
+            <!-- Diya -->
+
+            <div class="puja-card">
+
+                <div class="puja-icon">
+                    🪔
+                </div>
+
+                <h3>
+                    Deepam
+                </h3>
+
+                <p>
+                    Light a lamp and pray.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =================================
+         BLESSING SECTION
+    ================================== -->
+
+    <section
+        id="blessing"
+        class="blessing-section">
+
+
+        <div class="blessing-card">
+
+
+            <div class="blessing-icon">
+
+                🔱
+
+            </div>
+
+
+            <h2>
+
+                Receive Mahadev's Blessing
+
+            </h2>
+
+
+            <p>
+
+                Click below and receive a divine blessing
+                from Lord Shiva.
+
+            </p>
+
+
+            <button
+                class="blessing-btn"
+                onclick="receiveBlessing()">
+
+                🙏 Receive Blessing
+
+            </button>
+
+
+            <div id="blessingMessage">
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =================================
+         QUOTE
+    ================================== -->
+
+    <section class="quote-section">
+
+
+        <div class="quote">
+
+            <span>
+                “
+            </span>
+
+
+            <p>
+
+                When you feel alone,
+                look at the sky.
+                Mahadev is watching over you.
+
+            </p>
+
+
+            <span>
+                ”
+            </span>
+
+        </div>
+
+
+        <p class="har">
+
+            🔱 हर हर महादेव 🔱
+
+        </p>
+
+
+    </section>
+
+
+
+    <!-- =================================
+         DIYAS
+    ================================== -->
+
+    <div class="diyas">
+
+
+        <div class="diya">
+            🪔
+        </div>
+
+
+        <div class="diya">
+            🪔
+        </div>
+
+
+        <div class="diya">
+            🪔
+        </div>
+
+
+    </div>
+
+
+
+    <!-- =================================
+         FOOTER
+    ================================== -->
+
+    <footer>
+
+
+        <div class="footer-om">
+
+            ॐ
+
+        </div>
+
+
+        <p>
+
+            May Mahadev's blessings always be with you.
+
+        </p>
+
+
+        <p class="footer-har">
+
+            हर हर महादेव 🔱
+
+        </p>
+
+
+        <small>
+
+            Made with devotion ❤️
+
+        </small>
+
+
+    </footer>
+
+
+
+    <!-- =================================
+         OPTIONAL MUSIC
+    ================================== -->
+
+    <audio
+        id="shivAudio"
+        loop>
+
+        <source
+            src="https://cdn.pixabay.com/audio/2022/10/30/audio_946f8e0f6d.mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>

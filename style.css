@@ -1,0 +1,1333 @@
+/* =================================
+   BASIC RESET
+================================= */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+
+body {
+
+    min-height: 100vh;
+
+    overflow-x: hidden;
+
+    color: white;
+
+    font-family: "Poppins", sans-serif;
+
+
+    background:
+
+        radial-gradient(
+            circle at 50% 10%,
+            #172554 0%,
+            #071225 35%,
+            #020617 70%,
+            #000000 100%
+        );
+
+}
+
+
+
+/* =================================
+   TOP MAHADEV CHANT
+================================= */
+
+.top-chant {
+
+    width: 100%;
+
+    text-align: center;
+
+    padding: 16px 10px;
+
+    font-family: "Cinzel", serif;
+
+    font-size: 24px;
+
+    font-weight: 600;
+
+    letter-spacing: 2px;
+
+    color: #facc15;
+
+
+    background:
+
+        linear-gradient(
+            90deg,
+            #020617,
+            #172554,
+            #020617
+        );
+
+
+    border-top:
+        1px solid rgba(250,204,21,0.5);
+
+    border-bottom:
+        1px solid rgba(250,204,21,0.5);
+
+
+    box-shadow:
+        0 0 25px rgba(250,204,21,0.15);
+
+
+    text-shadow:
+
+        0 0 8px #facc15,
+
+        0 0 20px rgba(250,204,21,0.5);
+
+
+    position: relative;
+
+    z-index: 20;
+
+
+    animation:
+        chantGlow 3s ease-in-out infinite alternate;
+
+}
+
+
+@keyframes chantGlow {
+
+    from {
+
+        text-shadow:
+            0 0 5px #facc15;
+
+    }
+
+    to {
+
+        text-shadow:
+            0 0 10px #facc15,
+            0 0 25px #f59e0b;
+
+    }
+
+}
+
+
+
+/* =================================
+   STARS
+================================= */
+
+.stars {
+
+    position: fixed;
+
+    inset: 0;
+
+    background-image:
+
+        radial-gradient(
+            white 1px,
+            transparent 1px
+        );
+
+    background-size: 45px 45px;
+
+    opacity: 0.25;
+
+    animation:
+        starMove 20s linear infinite;
+
+    pointer-events: none;
+
+    z-index: -2;
+
+}
+
+
+@keyframes starMove {
+
+    from {
+
+        transform:
+            translateY(0);
+
+    }
+
+    to {
+
+        transform:
+            translateY(-45px);
+
+    }
+
+}
+
+
+
+/* =================================
+   MOON
+================================= */
+
+.moon {
+
+    position: fixed;
+
+    right: 7%;
+
+    top: 150px;
+
+    font-size: 100px;
+
+    color: #dbeafe;
+
+
+    text-shadow:
+
+        0 0 15px white,
+
+        0 0 40px #60a5fa,
+
+        0 0 80px #2563eb;
+
+
+    z-index: -1;
+
+}
+
+
+
+/* =================================
+   HEADER
+================================= */
+
+header {
+
+    width: 92%;
+
+    max-width: 1200px;
+
+    height: 80px;
+
+    margin: auto;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+
+    border-bottom:
+        1px solid rgba(255,255,255,0.15);
+
+}
+
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    font-size: 35px;
+
+    color: #facc15;
+
+}
+
+
+.logo span {
+
+    font-family: "Cinzel";
+
+    font-size: 14px;
+
+    color: white;
+
+}
+
+
+nav {
+
+    display: flex;
+
+    gap: 30px;
+
+}
+
+
+nav a {
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    transition: 0.3s;
+
+}
+
+
+nav a:hover {
+
+    color: #facc15;
+
+}
+
+
+.music-btn {
+
+    width: 45px;
+
+    height: 45px;
+
+    border-radius: 50%;
+
+    border: 1px solid #facc15;
+
+    background: transparent;
+
+    color: white;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+}
+
+
+
+/* =================================
+   HERO
+================================= */
+
+.hero {
+
+    min-height: 720px;
+
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: auto;
+
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 80px;
+
+}
+
+
+.hero-text {
+
+    max-width: 450px;
+
+}
+
+
+.small-title {
+
+    color: #facc15;
+
+    letter-spacing: 4px;
+
+    font-size: 15px;
+
+}
+
+
+h1 {
+
+    font-family: "Cinzel";
+
+    font-size:
+        clamp(42px, 7vw, 75px);
+
+    margin-top: 20px;
+
+
+    background:
+
+        linear-gradient(
+            90deg,
+            #fde68a,
+            #facc15,
+            #fff7ed
+        );
+
+
+    -webkit-background-clip: text;
+
+    color: transparent;
+
+
+    text-shadow:
+        0 0 20px rgba(250,204,21,0.25);
+
+}
+
+
+.subtitle {
+
+    color: #93c5fd;
+
+    letter-spacing: 5px;
+
+    margin-top: 10px;
+
+}
+
+
+.gold-line {
+
+    width: 130px;
+
+    height: 2px;
+
+    margin: 25px 0;
+
+    background: #facc15;
+
+    box-shadow:
+        0 0 15px #facc15;
+
+}
+
+
+.description {
+
+    line-height: 1.9;
+
+    color: #cbd5e1;
+
+}
+
+
+.har {
+
+    margin-top: 25px;
+
+    color: #facc15;
+
+    font-family: "Cinzel";
+
+    font-size: 20px;
+
+}
+
+
+
+/* =================================
+   SHIVA IMAGE
+================================= */
+
+.shiva-wrapper {
+
+    position: relative;
+
+    width: 410px;
+
+    height: 410px;
+
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+}
+
+
+.glow-ring {
+
+    position: absolute;
+
+    width: 390px;
+
+    height: 390px;
+
+    border-radius: 50%;
+
+
+    border:
+        2px solid #60a5fa;
+
+
+    box-shadow:
+
+        0 0 25px #2563eb,
+
+        0 0 80px rgba(37,99,235,0.7);
+
+
+    animation:
+        ringGlow 3s infinite alternate;
+
+}
+
+
+@keyframes ringGlow {
+
+    from {
+
+        transform:
+            scale(0.98);
+
+        opacity: 0.5;
+
+    }
+
+    to {
+
+        transform:
+            scale(1.04);
+
+        opacity: 1;
+
+    }
+
+}
+
+
+.shiva-image {
+
+    width: 330px;
+
+    height: 330px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+
+    position: relative;
+
+    z-index: 2;
+
+
+    border:
+        5px solid #facc15;
+
+
+    box-shadow:
+
+        0 0 30px #2563eb,
+
+        0 0 70px rgba(37,99,235,0.7);
+
+}
+
+
+.trishul {
+
+    position: absolute;
+
+    bottom: 5px;
+
+    left: 0;
+
+    font-size: 85px;
+
+    z-index: 4;
+
+
+    filter:
+        drop-shadow(0 0 15px #facc15);
+
+
+    animation:
+        float 3s ease-in-out infinite;
+
+}
+
+
+@keyframes float {
+
+    0%,100% {
+
+        transform:
+            translateY(0);
+
+    }
+
+    50% {
+
+        transform:
+            translateY(-12px);
+
+    }
+
+}
+
+
+
+/* =================================
+   SECTION
+================================= */
+
+.section {
+
+    width: 90%;
+
+    max-width: 1100px;
+
+    margin: 100px auto;
+
+    text-align: center;
+
+}
+
+
+.section-title span {
+
+    font-size: 35px;
+
+}
+
+
+.section-title h2 {
+
+    font-family: "Cinzel";
+
+    font-size: 35px;
+
+    color: #facc15;
+
+    margin: 10px;
+
+}
+
+
+.section-title p {
+
+    color: #94a3b8;
+
+}
+
+
+
+/* =================================
+   MANTRA CARD
+================================= */
+
+.mantra-card {
+
+    margin: 40px auto;
+
+    width: 340px;
+
+    padding: 35px;
+
+
+    border:
+        1px solid rgba(250,204,21,0.5);
+
+
+    border-radius: 25px;
+
+
+    background:
+        rgba(15,23,42,0.7);
+
+
+    box-shadow:
+        0 0 30px rgba(37,99,235,0.25);
+
+}
+
+
+.mantra-symbol {
+
+    font-size: 60px;
+
+    color: #60a5fa;
+
+
+    text-shadow:
+        0 0 20px #2563eb;
+
+}
+
+
+.mantra-card h3 {
+
+    font-family: "Cinzel";
+
+    font-size: 22px;
+
+}
+
+
+.counter {
+
+    font-size: 55px;
+
+    margin: 20px;
+
+    color: #facc15;
+
+}
+
+
+.counter small {
+
+    font-size: 15px;
+
+    color: #94a3b8;
+
+}
+
+
+.counter-note {
+
+    margin-top: 18px;
+
+    font-size: 12px;
+
+    color: #94a3b8;
+
+}
+
+
+.gold-btn,
+.blessing-btn {
+
+    padding: 14px 28px;
+
+    border:
+        1px solid #facc15;
+
+
+    border-radius: 30px;
+
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #854d0e,
+            #ca8a04
+        );
+
+
+    color: white;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+
+}
+
+
+.gold-btn:hover,
+.blessing-btn:hover {
+
+    transform:
+        scale(1.06);
+
+
+    box-shadow:
+        0 0 25px rgba(250,204,21,0.6);
+
+}
+
+
+.reset-btn {
+
+    margin-left: 8px;
+
+    padding: 12px 20px;
+
+    border-radius: 30px;
+
+    background: transparent;
+
+    border:
+        1px solid #475569;
+
+    color: #cbd5e1;
+
+    cursor: pointer;
+
+}
+
+
+
+/* =================================
+   AARADHANA
+================================= */
+
+.aaradhana-grid {
+
+    margin-top: 40px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+
+}
+
+
+.puja-card {
+
+    padding: 30px 15px;
+
+
+    background:
+        rgba(15,23,42,0.7);
+
+
+    border:
+        1px solid rgba(96,165,250,0.3);
+
+
+    border-radius: 20px;
+
+
+    transition: 0.3s;
+
+}
+
+
+.puja-card:hover {
+
+    transform:
+        translateY(-10px);
+
+
+    border-color:
+        #60a5fa;
+
+
+    box-shadow:
+        0 0 25px rgba(37,99,235,0.3);
+
+}
+
+
+.puja-icon {
+
+    font-size: 40px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.puja-card h3 {
+
+    color: #facc15;
+
+    margin-bottom: 10px;
+
+}
+
+
+.puja-card p {
+
+    color: #94a3b8;
+
+    font-size: 13px;
+
+}
+
+
+
+/* =================================
+   BLESSING
+================================= */
+
+.blessing-section {
+
+    width: 90%;
+
+    max-width: 800px;
+
+    margin: 120px auto;
+
+}
+
+
+.blessing-card {
+
+    padding: 60px 30px;
+
+    text-align: center;
+
+    border-radius: 30px;
+
+
+    border:
+        1px solid #60a5fa;
+
+
+    background:
+
+        radial-gradient(
+            circle,
+            rgba(30,64,175,0.35),
+            rgba(2,6,23,0.9)
+        );
+
+
+    box-shadow:
+        0 0 50px rgba(37,99,235,0.35);
+
+}
+
+
+.blessing-icon {
+
+    font-size: 60px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.blessing-card h2 {
+
+    font-family: "Cinzel";
+
+    color: #facc15;
+
+    font-size: 32px;
+
+}
+
+
+.blessing-card p {
+
+    color: #cbd5e1;
+
+    margin: 20px auto 30px;
+
+}
+
+
+#blessingMessage {
+
+    margin-top: 30px;
+
+    font-family: "Cinzel";
+
+    font-size: 20px;
+
+    color: #bfdbfe;
+
+    min-height: 30px;
+
+}
+
+
+
+/* =================================
+   QUOTE
+================================= */
+
+.quote-section {
+
+    text-align: center;
+
+    width: 90%;
+
+    max-width: 700px;
+
+    margin: 100px auto;
+
+}
+
+
+.quote {
+
+    padding: 35px;
+
+    border-top:
+        1px solid #facc15;
+
+    border-bottom:
+        1px solid #facc15;
+
+
+    font-family: "Cinzel";
+
+    font-size: 20px;
+
+    color: #e2e8f0;
+
+}
+
+
+.quote span {
+
+    color: #facc15;
+
+    font-size: 35px;
+
+}
+
+
+
+/* =================================
+   DIYAS
+================================= */
+
+.diyas {
+
+    display: flex;
+
+    justify-content: space-around;
+
+    max-width: 900px;
+
+    margin: 40px auto;
+
+}
+
+
+.diya {
+
+    font-size: 55px;
+
+
+    filter:
+        drop-shadow(0 0 15px #facc15);
+
+
+    animation:
+        diyaGlow 1.5s infinite alternate;
+
+}
+
+
+@keyframes diyaGlow {
+
+    from {
+
+        transform:
+            scale(1);
+
+    }
+
+    to {
+
+        transform:
+            scale(1.1);
+
+    }
+
+}
+
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+
+    text-align: center;
+
+    padding: 70px 20px;
+
+    border-top:
+        1px solid rgba(255,255,255,0.1);
+
+    color: #94a3b8;
+
+}
+
+
+.footer-om {
+
+    font-size: 50px;
+
+    color: #facc15;
+
+}
+
+
+.footer-har {
+
+    color: #facc15;
+
+    font-family: "Cinzel";
+
+    margin: 15px;
+
+}
+
+
+
+/* =================================
+   FLOATING OM
+================================= */
+
+.floating-om {
+
+    position: fixed;
+
+    color: #60a5fa;
+
+    opacity: 0.15;
+
+    font-size: 80px;
+
+    z-index: -1;
+
+
+    animation:
+        floatingOm 8s infinite ease-in-out;
+
+}
+
+
+.om1 {
+
+    left: 5%;
+
+    top: 30%;
+
+}
+
+
+.om2 {
+
+    right: 5%;
+
+    top: 60%;
+
+}
+
+
+.om3 {
+
+    left: 40%;
+
+    top: 85%;
+
+}
+
+
+@keyframes floatingOm {
+
+    0%,100% {
+
+        transform:
+            translateY(0)
+            rotate(0deg);
+
+    }
+
+    50% {
+
+        transform:
+            translateY(-30px)
+            rotate(10deg);
+
+    }
+
+}
+
+
+
+/* =================================
+   FALLING PETALS
+================================= */
+
+.petal {
+
+    position: fixed;
+
+    top: -20px;
+
+    font-size: 20px;
+
+    pointer-events: none;
+
+    animation:
+        fall linear forwards;
+
+    z-index: 10;
+
+}
+
+
+@keyframes fall {
+
+    to {
+
+        transform:
+            translateY(110vh)
+            rotate(360deg);
+
+        opacity: 0;
+
+    }
+
+}
+
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 800px) {
+
+
+    .top-chant {
+
+        font-size: 15px;
+
+        letter-spacing: 1px;
+
+        padding: 13px 5px;
+
+    }
+
+
+    header {
+
+        height: 65px;
+
+    }
+
+
+    nav {
+
+        display: none;
+
+    }
+
+
+    .hero {
+
+        flex-direction: column-reverse;
+
+        gap: 30px;
+
+        padding-top: 60px;
+
+    }
+
+
+    .hero-text {
+
+        text-align: center;
+
+    }
+
+
+    .gold-line {
+
+        margin: 20px auto;
+
+    }
+
+
+    .shiva-wrapper {
+
+        width: 310px;
+
+        height: 310px;
+
+    }
+
+
+    .glow-ring {
+
+        width: 300px;
+
+        height: 300px;
+
+    }
+
+
+    .shiva-image {
+
+        width: 250px;
+
+        height: 250px;
+
+    }
+
+
+    .trishul {
+
+        font-size: 65px;
+
+    }
+
+
+    .aaradhana-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+}
+
+
+
+@media (max-width: 450px) {
+
+
+    .aaradhana-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    h1 {
+
+        font-size: 42px;
+
+    }
+
+
+    .moon {
+
+        font-size: 70px;
+
+    }
+
+
+    .top-chant {
+
+        font-size: 13px;
+
+    }
+
+}
